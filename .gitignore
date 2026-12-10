@@ -1,0 +1,23 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos temporales de Jupyter y pytest
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Logs locales
+*.log
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
