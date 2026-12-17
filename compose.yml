@@ -15,6 +15,15 @@ services:
       - neo4j_plugins:/plugins              # plugins opcionales
     networks:
       - shared-network
+  python:
+    image: python:3.12-slim
+    container_name: python312
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: sh -c "pip install --no-cache-dir -r requirements.txt && tail -f /dev/null" #Instala todas las librerias de reuirements.txt y mantiene el contenedor en ejecución
+    networks:
+      - shared-network
 
 volumes:
   neo4j_data:
